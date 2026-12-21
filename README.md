@@ -4,7 +4,7 @@
 
 ## 网页版（发给朋友玩的就是这个）
 
-**https://carol3321.github.io/To-Xi/**
+**https://carol3321.github.io/Xi/**
 
 打开就能看，手机上也可以，手指/鼠标拖动可以旋转。
 
